@@ -6,7 +6,7 @@ Bienvenue sur mon portfolio professionnel réalisé dans le cadre du **BTS Servi
 
 ## 🎯 Qui suis-je ?
 
-Je m'appelle **Andrew PHAKEOVILAY**, étudiant(e) en **BTS SIO** — option **SISR** au sein de **Henri Matisse**.
+Je m'appelle **Andrew PHAKEOVILAY**, étudiant en **BTS SIO** — option **SISR** au sein de **Henri Matisse**.
 
 Passionné(e) par l'informatique, **l'administration des systèmes et réseaux** ainsi que la **cybersécurité**, je développe mes compétences techniques et méthodologiques à travers mes projets d'atelier de professionnalisation, mes travaux pratiques et mes périodes de stage en entreprise.
 
@@ -44,7 +44,7 @@ Passionné(e) par l'informatique, **l'administration des systèmes et réseaux**
 
 ## 📬 Me Contacter & Liens Utiles
 
-* 📄 **CV en ligne :** [Consulter mon CV](./cv.pdf) *(remplacez par l'URL de votre CV ou un fichier `./cv.pdf`)*
+* 📄 **CV en ligne :** [Consulter mon CV](./cv.pdf)
 * 💼 **LinkedIn :** [linkedin.com/in/andrew-phakeovilay](https://www.linkedin.com/in/andrew-phakeovilay-731925234/?isSelfProfile=true)
 * 💻 **GitHub :** [github.com/andrew-phakeovilay](https://github.com/andrew-phakeovilay/)
 * ✉️ **Email :** [andrew.p_pro@outlook.com](mailto:andrew.p_pro@outlook.com)

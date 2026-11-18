@@ -3,7 +3,7 @@
 > **Objectif :** Tracer votre parcours de professionnalisation, documenter vos réalisations pratiques et préparer le dossier numérique obligatoire pour l'examen final.
 
 ## 🏗️ Phase 1 : Initialisation de l'identité professionnelle
-- [ ] Créer ou mettre à jour mon profil professionnel (LinkedIn, GitHub) pour gérer mon identité numérique.
+- [x] Créer ou mettre à jour mon profil professionnel (LinkedIn, GitHub) pour gérer mon identité numérique.
 - [ ] Définir mon environnement d'apprentissage personnel et identifier mes sources de veille informationnelle.
 - [ ] Télécharger et stocker le modèle officiel du tableau de synthèse des réalisations professionnelles.
 
