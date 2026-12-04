@@ -66,21 +66,7 @@ Retrouvez ci-dessous l'ensemble des situations professionnelles, projets d'ateli
 
 ---
 
-<<<<<<< HEAD
-## 📦 Site association (Bloc 1.3/1.5)
-
-* 📄 **[Déploiement d'un site web d'une association](./site_association/fiche_site_association.html)**
-  * *Cadre :* Projet de cours 1ere année — Lycée Henri Matisse (Octobre 2026)
-  * *Technologies :* Visual Studio Code, HTML, CSS
-  * *Compétences mobilisées :* B1.3 (Présence en ligne), B1.5 (Mise à disposition de services)
-
----
-
-
-## ➕ Ajouter une nouvelle réalisation
-=======
 ## Ajouter une nouvelle réalisation
->>>>>>> upstream/main
 
 Pour documenter une nouvelle réalisation :
 1. Dupliquez le modèle [fiche_situation_template.md](../templates/fiche_situation_template.html) dans un sous-dossier de `realisations/` en le nommant `fiche_<nom>.md` (par exemple `realisations/support/fiche_ticketing.md`).

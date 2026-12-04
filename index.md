@@ -22,19 +22,7 @@ Passionné(e) par **[l'administration des systèmes et réseaux / le développem
 
 ## Parcours académique
 
-<<<<<<< HEAD
-Je m'appelle **Andrew PHAKEOVILAY**, étudiant en **BTS SIO** — option **SISR** au sein de **Henri Matisse**.
-
-Passionné(e) par l'informatique, **l'administration des systèmes et réseaux** ainsi que la **cybersécurité**, je développe mes compétences techniques et méthodologiques à travers mes projets d'atelier de professionnalisation, mes travaux pratiques et mes périodes de stage en entreprise.
-
----
-
-## 🎓 Mon Parcours Académique
-
-* **2026 – 2028 : BTS SIO (Option SISR)** — *Lycée Henri Matisse, Cugnaux*
-=======
 * **2024 – 2026 : BTS SIO (Option [SISR / SLAM])** — *Lycée Henri Matisse, Cugnaux*
->>>>>>> upstream/main
   * Administration des systèmes et réseaux, gestion de parc, développement et cybersécurité.
 * **2024 : BUT Informatique Parcours A** — *IUT Blagnac, Blagnac*
   *  Développement d'applications
@@ -64,12 +52,6 @@ Passionné(e) par l'informatique, **l'administration des systèmes et réseaux**
 
 ## Contact et liens utiles
 
-<<<<<<< HEAD
-* 📄 **CV en ligne :** [Consulter mon CV](./cv.pdf)
-* 💼 **LinkedIn :** [linkedin.com/in/andrew-phakeovilay](https://www.linkedin.com/in/andrew-phakeovilay-731925234/?isSelfProfile=true)
-* 💻 **GitHub :** [github.com/andrew-phakeovilay](https://github.com/andrew-phakeovilay/)
-* ✉️ **Email :** [andrew.p_pro@outlook.com](mailto:andrew.p_pro@outlook.com)
-=======
 {%- if page.cv_url contains '://' -%}
   {%- assign cv_href = page.cv_url -%}
 {%- else -%}
@@ -80,4 +62,3 @@ Passionné(e) par l'informatique, **l'administration des systèmes et réseaux**
 * **LinkedIn :** [{{ page.linkedin | remove: 'https://' | remove: 'http://' }}]({{ page.linkedin }})
 * **GitHub :** [{{ page.github | remove: 'https://' | remove: 'http://' }}]({{ page.github }})
 * **Email :** [{{ page.email }}](mailto:{{ page.email }})
->>>>>>> upstream/main
