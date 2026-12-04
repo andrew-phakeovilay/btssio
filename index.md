@@ -36,14 +36,17 @@ Passionné par **l'administration des systèmes et réseaux** ainsi que par la *
   * *[Exemple : Mise en place d'une infrastructure réseau segmentée / Développement d'un module métier]*
   * *[Lien vers la fiche de réalisation correspondante]*
 
-### Professeur à domicile - *Acadomia* 
-*(2 mois 2026)*
+### TEST Stage de 1re année — *Clinique Sainte-Anne (Montpellier)* *(Mai 2025)*
+* **Missions principales :**
+  * Automatisation du déploiement de l'agent GLPI par GPO Active Directory et remontée d'inventaire.
+  * Voir la réalisation : [Déploiement d'un agent GLPI](./realisations/gestion_de_parc/fiche_glpi.html)
+
+### Professeur à domicile - *Acadomia* *(2 mois 2026)*
 * **Missions principales :**
   * *Enseignement de cours de mathématiques de 1ère et 3ème*
   * *Interaction dynamique avec les élèves*
 
-### POE Équipier Polyvalent - *LIDL* 
-*(2 mois 2026)*
+### POE Équipier Polyvalent - *LIDL* *(2 mois 2026)*
 * **Missions principales :**
   * *Gestion des opérations courantes en magasin*
   * *Réapprovisionnement et mise en rayon des produits*
@@ -57,10 +60,12 @@ Passionné par **l'administration des systèmes et réseaux** ainsi que par la *
   * *Amélioration et gestion de la base de données*
   * *Réalisation de tests et corrections d’anomalies*
 
-### Stage de 1re année — *Clinique Sainte-Anne (Montpellier)* *(Mai 2025)*
+### Stagiaire Développeur — *Mecaprotec* *(2 mois 2023)*
 * **Missions principales :**
-  * Automatisation du déploiement de l'agent GLPI par GPO Active Directory et remontée d'inventaire.
-  * Voir la réalisation : [Déploiement d'un agent GLPI](./realisations/gestion_de_parc/fiche_glpi.html)
+  * *Participation à la migration et à l’administration d’un serveur LAMP*
+  * *Traitement et résolution de tickets de support informatique*
+  * *Rédaction de documentation technique et procédures internes*
+  * *Assistance aux équipes techniques sur les tâches de maintenance*
 
 ---
 

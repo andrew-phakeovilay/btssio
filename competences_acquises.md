@@ -55,8 +55,8 @@ Ce document assure la traçabilité de votre montée en compétences sur le **Bl
 
 ### Activité 1.3 : Développer la présence en ligne de l'organisation
 
-- [ ] ~~**S12 — Technologies et programmation Web :** normes HTML/CSS, langages clients/serveurs, requêtage et manipulation de données, déploiement et paramétrage d'un CMS, conventions d'écriture et référencement (SEO).~~  
-  *Preuve / Contexte de validation :* 
+- [X] **S12 — Technologies et programmation Web :** normes HTML/CSS, langages clients/serveurs, requêtage et manipulation de données, déploiement et paramétrage d'un CMS, conventions d'écriture et référencement (SEO). <br>
+  *Preuve / Contexte de validation :* [Déploiement d'un site web d'une association](./realisations/site_association/fiche_site_association.md)
 
 - [ ] ~~**S13 — Cadre économique et juridique du Web :** e-réputation d'une organisation, responsabilités respectives de l'éditeur et de l'hébergeur, mentions légales, conditions générales d'utilisation (CGU), conformité RGPD appliquée au web, droits sur les contenus et gestion des noms de domaine.~~  
   *Preuve / Contexte de validation :* 

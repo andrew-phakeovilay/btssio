@@ -1,3 +1,11 @@
+---
+title: "Déploiement d'un site web d'une association"
+bloc: "Développer la présence en ligne (Bloc 1.3), Mettre à disposition des utilisateurs un service informatique (Bloc 1.5)"
+cadre: "Lycée Henri Matisse (Octobre 2026)"
+technologies: "HTML, CSS, GIT Bash, Visual Studio Code, Windows 10/11"
+competences: "B1.3 (Patrimoine), B1.5 (Mise à disposition de services)"
+---
+
 # EXEMPLE FICHE DE SITUATION PROFESSIONNELLE — BLOC 1 (ÉPREUVE E5)
 
 ## 1. IDENTIFICATION GÉNÉRALE
