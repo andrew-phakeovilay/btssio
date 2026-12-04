@@ -1,28 +1,28 @@
 ---
-title: "Prénom NOM"
-description: "Étudiant(e) en BTS SIO — Option [SISR / SLAM]"
+title: "Andrew Phakeovilay"
+description: "Étudiant en BTS SIO — Option SISR"
 # Remplacez le chemin ci-dessous par votre photo de profil (ex : /assets/img/ma_photo.jpg)
 avatar: "/assets/img/logo_btssio.webp"
 avatar_alt: "Logo BTS SIO — Lycée Henri Matisse Cugnaux"
 # Vos coordonnées et liens (propagés automatiquement dans l'en-tête et le menu du site)
 ville: "Cugnaux / Toulouse"
-email: "prenom.nom@exemple.fr"
-linkedin: "https://www.linkedin.com/in/votre-profil"
-github: "https://github.com/lynjadev"
-cv_url: "https://votre-lien-cv.fr"
+email: "andrew.p_pro@outlook.com"
+linkedin: "https://www.linkedin.com/in/andrew-phakeovilay-731925234"
+github: "https://github.com/andrew-phakeovilay"
+cv_url: "./assets/cv.pdf"
 ---
 
 ## Profil
 
-Étudiant(e) en **BTS Services Informatiques aux Organisations (BTS SIO)** — option **[SISR / SLAM]** au **Lycée Henri Matisse (Cugnaux)**.
+Étudiant en **BTS Services Informatiques aux Organisations (BTS SIO)** — option **SISR** au **Lycée Henri Matisse (Cugnaux)**.
 
-Passionné(e) par **[l'administration des systèmes et réseaux / le développement d'applications et la conception logicielle]** ainsi que par la **cybersécurité**, je développe mes compétences techniques et méthodologiques à travers mes projets d'atelier de professionnalisation, mes travaux pratiques et mes périodes de stage en entreprise.
+Passionné par **l'administration des systèmes et réseaux** ainsi que par la **cybersécurité**, je développe mes compétences techniques et méthodologiques à travers mes projets d'atelier de professionnalisation, mes travaux pratiques et mes périodes de stage en entreprise.
 
 ---
 
 ## Parcours académique
 
-* **2024 – 2026 : BTS SIO (Option [SISR / SLAM])** — *Lycée Henri Matisse, Cugnaux*
+* **2024 – 2026 : BTS SIO (Option SISR)** — *Lycée Henri Matisse, Cugnaux*
   * Administration des systèmes et réseaux, gestion de parc, développement et cybersécurité.
 * **2024 : BUT Informatique Parcours A** — *IUT Blagnac, Blagnac*
   *  Développement d'applications
@@ -31,10 +31,31 @@ Passionné(e) par **[l'administration des systèmes et réseaux / le développem
 
 ## Expériences professionnelles et stages
 
-### Stage de 2e année — *[Nom de l'entreprise]* *(À venir / Dates)*
+### Stage de 1ère année BTS SIO — *[Nom de l'entreprise]* *(À venir / Dates)*
 * **Missions principales :**
   * *[Exemple : Mise en place d'une infrastructure réseau segmentée / Développement d'un module métier]*
   * *[Lien vers la fiche de réalisation correspondante]*
+
+### Professeur à domicile - *Acadomia* 
+*(2 mois 2026)*
+* **Missions principales :**
+  * *Enseignement de cours de mathématiques de 1ère et 3ème*
+  * *Interaction dynamique avec les élèves*
+
+### POE Équipier Polyvalent - *LIDL* 
+*(2 mois 2026)*
+* **Missions principales :**
+  * *Gestion des opérations courantes en magasin*
+  * *Réapprovisionnement et mise en rayon des produits*
+  * *Accueil et orientation des clients*
+  * *Respect des procédures de qualité, d’hygiène et de sécurité*
+
+### Stagiaire Développeur — *Soplami* *(4 mois 2024)*
+* **Missions principales :**
+  * *Participation à la migration d’une application web de PHP vers JavaScript*
+  * *Refactorisation et optimisation du code existant afin d'améliorer la maintenabilité et les performances*
+  * *Amélioration et gestion de la base de données*
+  * *Réalisation de tests et corrections d’anomalies*
 
 ### Stage de 1re année — *Clinique Sainte-Anne (Montpellier)* *(Mai 2025)*
 * **Missions principales :**
@@ -58,7 +79,7 @@ Passionné(e) par **[l'administration des systèmes et réseaux / le développem
   {%- assign cv_href = page.cv_url | relative_url -%}
 {%- endif %}
 
-* **CV en ligne :** [Consulter mon CV]({{ cv_href }}) *(modifiez `cv_url` en haut de ce fichier, ou pointez vers un PDF local ex. `/assets/cv.pdf`)*
+* **CV en ligne :** [Consulter mon CV]({{ cv_href }})
 * **LinkedIn :** [{{ page.linkedin | remove: 'https://' | remove: 'http://' }}]({{ page.linkedin }})
 * **GitHub :** [{{ page.github | remove: 'https://' | remove: 'http://' }}]({{ page.github }})
 * **Email :** [{{ page.email }}](mailto:{{ page.email }})
